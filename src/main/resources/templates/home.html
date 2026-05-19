@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio de Software Interactivo e Inteligente</title>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body>
+<header class="site-header">
+    <div class="container navbar">
+        <a class="brand" th:href="@{/}">
+            <span class="brand-mark">SI</span>
+            <span>UABC · FCITEC</span>
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="#investigadores">Investigadores</a>
+            <a href="#publicaciones">Publicaciones</a>
+            <a href="#lineas">Líneas</a>
+            <a href="#contacto">Contacto</a>
+            <a class="btn btn-outline mobile-nav-auth" th:href="@{/login}">Acceso investigadores</a>
+        </nav>
+
+        <div class="nav-actions">
+            <a class="btn btn-outline nav-stable-action" th:href="@{/login}">Acceso investigadores</a>
+            <button class="mobile-toggle" type="button" id="mobileToggle" aria-label="Abrir menú">☰</button>
+        </div>
+    </div>
+</header>
+
+<main class="home-view" id="home">
+    <section class="hero">
+        <div class="container hero-grid">
+            <div>
+                <span class="eyebrow">Grupo de investigación</span>
+                <h1>Laboratorio de Software Interactivo e Inteligente.</h1>
+                <p>Innovación en IA, Software e Industria</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#investigadores">Conoce al equipo</a>
+                    <a class="btn btn-outline" href="#publicaciones">Ver publicaciones</a>
+                </div>
+
+                <div class="stat-strip">
+                    <div class="stat-card"><strong th:text="${totalResearchers}">3</strong><span>Investigadores</span></div>
+                    <div class="stat-card"><strong th:text="${totalPapers}">8</strong><span>Papers registrados</span></div>
+                    <div class="stat-card"><strong th:text="${totalProjects > 0 ? totalProjects + '+' : totalProjects}">0</strong><span>Proyectos</span></div>
+                    <div class="stat-card"><strong>3</strong><span>Líneas principales</span></div>
+                </div>
+            </div>
+
+            <aside class="hero-panel">
+                <article class="featured-card">
+                    <div class="featured-top">
+                        <span class="tag">Laboratorio académico</span>
+                        <h2>Investigación aplicada en IA, HCI y educación digital.</h2>
+                    </div>
+                    <div class="featured-body">
+                        <p>Un espacio institucional para consultar perfiles, enlaces académicos y producción científica reciente de cada investigador.</p>
+                        <div class="mini-list">
+                            <div class="mini-item"><span>Perfiles</span><strong th:text="${totalResearchers}">3</strong></div>
+                            <div class="mini-item"><span>Papers</span><strong th:text="${totalPapers}">8</strong></div>
+                            <div class="mini-item"><span>Líneas</span><strong>3</strong></div>
+                        </div>
+                    </div>
+                </article>
+            </aside>
+        </div>
+    </section>
+
+    <section class="section" id="investigadores">
+        <div class="container">
+            <div class="section-heading">
+                <div>
+                    <div class="section-kicker">Equipo</div>
+                    <h2>Investigadores</h2>
+                </div>
+            </div>
+
+            <div class="researcher-grid">
+                <article class="researcher-card" th:each="researcher : ${researchers}">
+                    <div class="researcher-cover"
+                         th:style="${researcher.hasBanner()} ? |background-image: url('${researcher.bannerUrl}')| : ''"></div>
+                    <div class="researcher-body">
+                        <div class="avatar" th:classappend="${researcher.hasPhoto()} ? ' has-photo' : ''"
+                             th:style="${researcher.hasPhoto()} ? |background-image: url('${researcher.photoUrl}')| : ''">
+                            <span th:text="${researcher.initials}">SI</span>
+                        </div>
+                        <h3 th:text="${researcher.name}">Nombre</h3>
+                        <div class="role" th:if="${!#strings.isEmpty(researcher.roleDescription)}" th:text="${researcher.roleDescription}">Investigador</div>
+                        <div class="pill-row" th:if="${!#lists.isEmpty(researcher.researchLineList)}">
+                            <span class="pill" th:each="line : ${researcher.researchLineList}" th:text="${line}">HCI</span>
+                        </div>
+                        <div class="mini-list" th:if="${!#strings.isEmpty(researcher.statPublications) or !#strings.isEmpty(researcher.statProjects)}">
+                            <div class="mini-item" th:if="${!#strings.isEmpty(researcher.statPublications)}"><span>Publicaciones</span><strong th:text="${researcher.statPublications}">0</strong></div>
+                            <div class="mini-item" th:if="${!#strings.isEmpty(researcher.statProjects)}"><span>Proyectos</span><strong th:text="${researcher.statProjects}">0</strong></div>
+                        </div>
+
+                        <div class="social-row">
+                            <a class="social-btn" th:each="social : ${researcher.socialLinks}" th:if="${!social.email}"
+                               th:href="${social.href}" target="_blank" rel="noopener" th:title="${social.name}">
+                                <img class="social-logo" th:if="${social.iconAvailable}" th:src="${social.iconUrl}" th:alt="${social.name}" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.classList.remove('social-fallback-hidden');">
+                                <span th:classappend="${social.iconAvailable} ? ' social-fallback-hidden' : ''" th:text="${social.shortLabel}">GS</span>
+                            </a>
+                        </div>
+                        <div class="email-social-row" th:each="social : ${researcher.socialLinks}" th:if="${social.email}">
+                            <a class="btn btn-outline" th:href="${social.href}">Correo</a>
+                        </div>
+
+                        <div class="card-actions">
+                            <a class="btn btn-primary" th:href="@{/perfil/{id}(id=${researcher.id})}">Ver perfil</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="publicaciones">
+        <div class="container">
+            <div class="section-heading">
+                <div>
+                    <div class="section-kicker">Producción científica</div>
+                    <h2>Publicaciones recientes</h2>
+                </div>
+            </div>
+
+            <div class="publication-layout">
+                <div class="publication-list recent-publications-grid">
+                    <article class="publication-card" th:each="paper : ${recentPublications}">
+                        <div>
+                            <h4 th:text="${paper.title}">Título</h4>
+                            <span th:text="${paper.researcher.name}">Autor</span>
+                        </div>
+                        <a class="btn btn-outline" th:href="${paper.link}" target="_blank" rel="noopener">Abrir</a>
+                    </article>
+                    <div class="empty-state" th:if="${#lists.isEmpty(recentPublications)}">Todavía no hay publicaciones registradas.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="lineas">
+        <div class="container">
+            <div class="section-heading">
+                <div>
+                    <div class="section-kicker">Áreas</div>
+                    <h2>Líneas de investigación</h2>
+                </div>
+            </div>
+
+            <div class="lines-grid">
+                <article class="line-card">
+                    <div class="line-icon">01</div>
+                    <h3>Interacción Humano-Computadora</h3>
+                    <p>Diseño y evaluación de interfaces, experiencia de usuario, accesibilidad y sistemas centrados en el usuario.</p>
+                </article>
+                <article class="line-card">
+                    <div class="line-icon">02</div>
+                    <h3>Inteligencia Artificial</h3>
+                    <p>Modelos inteligentes, optimización, sistemas adaptativos y aplicaciones de IA en contextos reales.</p>
+                </article>
+                <article class="line-card">
+                    <div class="line-icon">03</div>
+                    <h3>Educación digital</h3>
+                    <p>eLearning, sistemas tutores inteligentes, analítica de aprendizaje y tecnología educativa.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="footer" id="contacto">
+    <div class="container footer-grid">
+        <div>
+            <h3>UABC · FCITEC</h3>
+            <p>Laboratorio de Software Interactivo e Inteligente.</p>
+            <p>UABC · Facultad de Ciencias de la Ingeniería y Tecnología.</p>
+        </div>
+        <div>
+            <h4>Navegación</h4>
+            <a href="#investigadores">Investigadores</a>
+            <a href="#publicaciones">Publicaciones</a>
+            <a href="#lineas">Líneas</a>
+        </div>
+        <div>
+            <p>© 2026 UABC · FCITEC</p>
+        </div>
+    </div>
+</footer>
+<script th:src="@{/js/app.js}"></script>
+</body>
+</html>

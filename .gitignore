@@ -1,0 +1,42 @@
+# Maven / Java
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Logs
+logs/
+*.log
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Variables / configuración local
+.env
+application-local.properties
+application-dev.properties
+application-prod.properties
+
+# Archivos subidos por usuarios
+uploads/**
+!uploads/
+!uploads/.gitkeep
+!uploads/researchers/
+!uploads/researchers/.gitkeep
+
+# Zips o respaldos
+*.zip
+*.rar
+*.7z
+*.bak
+*.backup

@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel privado</title>
+    <link rel="stylesheet" th:href="@{/css/app.css}">
+</head>
+<body>
+<header class="site-header">
+    <div class="container navbar">
+        <a class="brand" th:href="@{/}">
+            <span class="brand-mark">SI</span>
+            <span>UABC · FCITEC</span>
+        </a>
+        <nav class="nav-links" id="navLinks">
+            <a th:href="@{/#investigadores}">Investigadores</a>
+            <a th:href="@{/#publicaciones}">Publicaciones</a>
+            <a th:href="@{/#lineas}">Líneas</a>
+            <a th:href="@{/#contacto}">Contacto</a>
+            <a class="btn btn-outline mobile-nav-auth" th:href="@{/logout}">Cerrar sesión</a>
+        </nav>
+        <div class="nav-actions">
+            <a class="btn btn-outline nav-stable-action" th:href="@{/logout}">Cerrar sesión</a>
+            <button class="mobile-toggle" type="button" id="mobileToggle" aria-label="Abrir menú">☰</button>
+        </div>
+    </div>
+</header>
+
+<section class="admin-view" style="display: block;">
+    <div class="container">
+        <div class="admin-header">
+            <div class="admin-title">
+                <div class="section-kicker">Panel privado</div>
+                <h2 th:text="${researcher.name}">Mis publicaciones</h2>
+            </div>
+            <button class="btn btn-outline" type="button" id="openPasswordModalBtn">Cambiar contraseña</button>
+        </div>
+
+        <div class="alert alert-warning show persistent-alert" th:if="${researcher.passwordChangeRequired}">
+            Estás usando una contraseña provisional. Por seguridad, usa el botón <strong>Cambiar contraseña</strong> para actualizarla.
+        </div>
+        <div class="alert alert-error show" th:if="${error}" th:text="${error}">Ocurrió un error.</div>
+        <div class="alert alert-success show" th:if="${success}" th:text="${success}">Cambios guardados correctamente.</div>
+
+        <div class="admin-grid">
+            <div class="admin-stack">
+                <form class="admin-card" th:action="@{/admin/profile}" method="post" enctype="multipart/form-data">
+                    <h3>Datos del perfil</h3>
+                    <div class="form-grid">
+                        <div class="field">
+                            <label for="profileName">Nombre</label>
+                            <input id="profileName" name="profileName" type="text" th:value="${researcher.name}" placeholder="Nombre completo" required>
+                        </div>
+                        <div class="field">
+                            <label for="profileRole">Línea descriptiva</label>
+                            <input id="profileRole" name="profileRole" type="text" th:value="${researcher.roleDescription}" placeholder="Ej. Investigadora · Software, eLearning y HCI">
+                        </div>
+                        <div class="field">
+                            <label for="profileLines">Etiquetas / líneas</label>
+                            <input id="profileLines" name="profileLines" type="text" th:value="${researcher.researchLines}" placeholder="Separadas por coma">
+                            <small>Separadas por coma.</small>
+                        </div>
+                        <div class="field">
+                            <label for="profilePhotoFile">Foto de perfil</label>
+                            <input id="profilePhotoFile" name="profilePhotoFile" type="file" accept="image/png,image/jpeg,image/webp">
+                            <small th:if="${researcher.hasPhoto()}">Ya hay una foto de perfil cargada. Selecciona otra imagen solo si deseas reemplazarla.</small>
+                            <small th:unless="${researcher.hasPhoto()}">Formatos permitidos: JPG, PNG o WEBP.</small>
+                            <button class="btn btn-danger media-delete-btn"
+                                    type="submit"
+                                    form="deleteProfilePhotoForm"
+                                    th:if="${researcher.hasPhoto()}"
+                                    onclick="return confirm('¿Borrar la foto de perfil?')">
+                                Borrar foto de perfil
+                            </button>
+                        </div>
+                        <div class="field">
+                            <label for="profileBannerFile">Foto del banner</label>
+                            <input id="profileBannerFile" name="profileBannerFile" type="file" accept="image/png,image/jpeg,image/webp">
+                            <small th:if="${researcher.hasBanner()}">Ya hay una foto de banner cargada. Selecciona otra imagen solo si deseas reemplazarla.</small>
+                            <small th:unless="${researcher.hasBanner()}">Formatos permitidos: JPG, PNG o WEBP.</small>
+                            <button class="btn btn-danger media-delete-btn"
+                                    type="submit"
+                                    form="deleteProfileBannerForm"
+                                    th:if="${researcher.hasBanner()}"
+                                    onclick="return confirm('¿Borrar la foto del banner?')">
+                                Borrar foto del banner
+                            </button>
+                        </div>
+                        <div class="field">
+                            <label for="profileBio">Biografía</label>
+                            <textarea id="profileBio" name="profileBio" placeholder="Biografía del investigador" th:text="${researcher.bio}"></textarea>
+                        </div>
+                        <button class="btn btn-primary" type="submit">Guardar perfil</button>
+                    </div>
+                </form>
+
+                <form class="admin-card" th:action="@{/admin/stats}" method="post">
+                    <h3>Indicadores del perfil</h3>
+                    <div class="form-grid two-columns">
+                        <div class="field">
+                            <label for="statPublications">Publicaciones</label>
+                            <input id="statPublications" name="statPublications" type="text" th:value="${researcher.statPublications}" placeholder="Ej. 25+">
+                        </div>
+                        <div class="field">
+                            <label for="statProjects">Proyectos</label>
+                            <input id="statProjects" name="statProjects" type="text" th:value="${researcher.statProjects}" placeholder="Ej. 10+">
+                        </div>
+                        <div class="field">
+                            <label for="statThesis">Tesis</label>
+                            <input id="statThesis" name="statThesis" type="text" th:value="${researcher.statThesis}" placeholder="Ej. 8+">
+                        </div>
+                        <div class="field">
+                            <label for="statSitePapers">Papers en sitio</label>
+                            <input id="statSitePapers" name="statSitePapers" type="text" th:value="${researcher.statSitePapers}" placeholder="0">
+                        </div>
+                        <div class="field">
+                            <label for="statJcr">JCR</label>
+                            <input id="statJcr" name="statJcr" type="text" th:value="${researcher.statJcr}" placeholder="Ej. 5">
+                        </div>
+                        <div class="field full-span">
+                            <button class="btn btn-primary" type="submit">Guardar indicadores</button>
+                        </div>
+                    </div>
+                </form>
+
+                <form class="admin-card" th:action="@{/admin/socials}" method="post">
+                    <h3>Links de redes académicas</h3>
+                    <div class="social-field-list" id="socialFields">
+                        <div class="social-field-row" th:each="social : ${researcher.socialLinks}">
+                            <input type="hidden" name="socialName" th:value="${social.name}">
+                            <div class="field">
+                                <label class="social-admin-label">
+                                    <img class="social-admin-logo" th:if="${social.iconAvailable}" th:src="${social.iconUrl}" th:alt="${social.name}" loading="lazy" onerror="this.style.display='none';">
+                                    <span th:text="${social.name}">Red</span>
+                                </label>
+                                <input type="text" name="socialUrl" th:value="${social.url}" placeholder="https://...">
+                            </div>
+                            <button class="btn btn-danger icon-btn remove-social-btn" type="button" title="Quitar de este guardado">🗑</button>
+                        </div>
+                        <div class="empty-state" th:if="${#lists.isEmpty(researcher.socialLinks)}">Aún no hay redes académicas registradas.</div>
+                    </div>
+
+                    <div style="height: 18px"></div>
+                    <div class="custom-social-row">
+                        <div class="field">
+                            <label for="customSocialName">Agregar otra red</label>
+                            <input id="customSocialName" name="customSocialName" type="text" placeholder="Ej. ORCID, Scholar, Scopus">
+                        </div>
+                        <div class="field">
+                            <label for="customSocialUrl">Link o correo</label>
+                            <input id="customSocialUrl" name="customSocialUrl" type="text" placeholder="https://...">
+                        </div>
+                        <button class="btn btn-primary" type="submit">Guardar links</button>
+                    </div>
+                </form>
+
+                <form id="deleteProfilePhotoForm" th:action="@{/admin/profile/photo/delete}" method="post"></form>
+                <form id="deleteProfileBannerForm" th:action="@{/admin/profile/banner/delete}" method="post"></form>
+            </div>
+
+            <div class="admin-card">
+                <h3 id="paperFormTitle">Agregar paper</h3>
+                <form class="form-grid admin-publication-form" th:action="@{/admin/publications}" method="post" id="paperForm">
+                    <input type="hidden" id="paperId" name="paperId">
+                    <div class="field">
+                        <label for="paperTitle">Título del paper</label>
+                        <input id="paperTitle" name="paperTitle" type="text" placeholder="Título de la publicación" required>
+                    </div>
+                    <div class="field">
+                        <label for="paperLink">Link del paper</label>
+                        <input id="paperLink" name="paperLink" type="url" placeholder="https://doi.org/..." required>
+                    </div>
+                    <div class="paper-actions">
+                        <button class="btn btn-primary" type="submit">Guardar publicación</button>
+                        <button class="btn btn-outline" type="button" id="cancelEditBtn">Cancelar edición</button>
+                    </div>
+                </form>
+
+                <h3>Mis papers</h3>
+                <p style="color: var(--muted); font-weight: 650; margin: -8px 0 14px;">Usa las flechas para decidir qué publicaciones aparecen primero.</p>
+                <div class="publication-list">
+                    <article class="publication-card" th:each="paper, paperStatus : ${researcher.publications}">
+                        <div>
+                            <h4 th:text="${paper.title}">Paper</h4>
+                            <span th:text="${paper.link}">Link</span>
+                        </div>
+                        <div class="paper-actions compact">
+                            <form class="inline-form" th:action="@{/admin/publications/{id}/move(id=${paper.id})}" method="post">
+                                <input type="hidden" name="direction" value="-1">
+                                <button class="btn btn-outline icon-btn" type="submit" title="Subir" th:disabled="${paperStatus.first}">↑</button>
+                            </form>
+                            <form class="inline-form" th:action="@{/admin/publications/{id}/move(id=${paper.id})}" method="post">
+                                <input type="hidden" name="direction" value="1">
+                                <button class="btn btn-outline icon-btn" type="submit" title="Bajar" th:disabled="${paperStatus.last}">↓</button>
+                            </form>
+                            <button class="btn btn-outline icon-btn edit-paper-btn" type="button" title="Editar"
+                                    th:data-id="${paper.id}" th:data-title="${paper.title}" th:data-link="${paper.link}">✎</button>
+                            <form class="inline-form" th:action="@{/admin/publications/{id}/delete(id=${paper.id})}" method="post" onsubmit="return confirm('¿Eliminar esta publicación?')">
+                                <button class="btn btn-danger icon-btn" type="submit" title="Eliminar">🗑</button>
+                            </form>
+                        </div>
+                    </article>
+                    <div class="empty-state" th:if="${#lists.isEmpty(researcher.publications)}">Aún no has agregado papers.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<div class="modal-backdrop" id="passwordModal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="passwordModalTitle">
+        <div class="modal-header">
+            <div>
+                <div class="section-kicker">Seguridad</div>
+                <h3 id="passwordModalTitle">Cambiar contraseña</h3>
+            </div>
+            <button class="modal-close" type="button" id="closePasswordModalBtn" aria-label="Cerrar modal">×</button>
+        </div>
+
+        <form class="form-grid" th:action="@{/admin/password}" method="post">
+            <div class="field">
+                <label for="currentPassword">Contraseña actual</label>
+                <input id="currentPassword" name="currentPassword" type="password" placeholder="Contraseña provisional o actual" required>
+            </div>
+            <div class="field">
+                <label for="newPassword">Nueva contraseña</label>
+                <input id="newPassword" name="newPassword" type="password" placeholder="Mínimo 8 caracteres" required>
+            </div>
+            <div class="field">
+                <label for="confirmPassword">Confirmar nueva contraseña</label>
+                <input id="confirmPassword" name="confirmPassword" type="password" placeholder="Repite la nueva contraseña" required>
+            </div>
+            <div class="modal-actions">
+                <button class="btn btn-primary" type="submit">Guardar contraseña</button>
+                <button class="btn btn-outline" type="button" id="cancelPasswordModalBtn">Cancelar</button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script th:src="@{/js/app.js}"></script>
+</body>
+</html>
