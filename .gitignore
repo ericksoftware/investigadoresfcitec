@@ -40,3 +40,7 @@ uploads/**
 *.7z
 *.bak
 *.backup
+
+.agents/skills/
+.codex/
+graphify-out/
