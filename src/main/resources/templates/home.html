@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Laboratorio de Software Interactivo e Inteligente</title>
     <link rel="stylesheet" th:href="@{/css/app.css}">
+    <link rel="stylesheet" th:href="@{/css/redesign.css}">
 </head>
 <body>
 <header class="site-header">
@@ -33,9 +34,8 @@
     <section class="hero">
         <div class="container hero-grid">
             <div>
-                <span class="eyebrow">Grupo de investigación</span>
-                <h1>Laboratorio de Software Interactivo e Inteligente.</h1>
-                <p>Innovación en IA, Software e Industria</p>
+                <h1>Software Interactivo e Inteligente</h1>
+                <p>Tres investigadores explorando el punto de encuentro entre inteligencia artificial, interacción y educación digital.</p>
                 <div class="hero-actions">
                     <a class="btn btn-primary" href="#investigadores">Conoce al equipo</a>
                     <a class="btn btn-outline" href="#publicaciones">Ver publicaciones</a>
@@ -49,21 +49,20 @@
                 </div>
             </div>
 
-            <aside class="hero-panel">
-                <article class="featured-card">
-                    <div class="featured-top">
-                        <span class="tag">Laboratorio académico</span>
-                        <h2>Investigación aplicada en IA, HCI y educación digital.</h2>
-                    </div>
-                    <div class="featured-body">
-                        <p>Un espacio institucional para consultar perfiles, enlaces académicos y producción científica reciente de cada investigador.</p>
-                        <div class="mini-list">
-                            <div class="mini-item"><span>Perfiles</span><strong th:text="${totalResearchers}">3</strong></div>
-                            <div class="mini-item"><span>Papers</span><strong th:text="${totalPapers}">8</strong></div>
-                            <div class="mini-item"><span>Líneas</span><strong>3</strong></div>
-                        </div>
-                    </div>
-                </article>
+            <aside class="hero-symbol" aria-label="Símbolo del laboratorio: tres investigadores conectados">
+                <svg viewBox="0 0 520 520" role="img" aria-hidden="true">
+                    <circle class="symbol-orbit symbol-orbit-outer" cx="260" cy="260" r="205"/>
+                    <circle class="symbol-orbit" cx="260" cy="260" r="130"/>
+                    <path class="symbol-path" d="M165 185 L355 185 L260 350 Z"/>
+                    <circle class="symbol-node" cx="165" cy="185" r="34"/>
+                    <circle class="symbol-node symbol-node-two" cx="355" cy="185" r="34"/>
+                    <circle class="symbol-node symbol-node-three" cx="260" cy="350" r="34"/>
+                    <circle class="symbol-core" cx="260" cy="260" r="18"/>
+                </svg>
+                <div class="hero-symbol-caption">
+                    <span>LSII</span>
+                    <small>Investigación · Interacción · Inteligencia</small>
+                </div>
             </aside>
         </div>
     </section>
@@ -72,8 +71,7 @@
         <div class="container">
             <div class="section-heading">
                 <div>
-                    <div class="section-kicker">Equipo</div>
-                    <h2>Investigadores</h2>
+                    <h2>Nuestros investigadores</h2>
                 </div>
             </div>
 
@@ -120,7 +118,6 @@
         <div class="container">
             <div class="section-heading">
                 <div>
-                    <div class="section-kicker">Producción científica</div>
                     <h2>Publicaciones recientes</h2>
                 </div>
             </div>
@@ -144,7 +141,6 @@
         <div class="container">
             <div class="section-heading">
                 <div>
-                    <div class="section-kicker">Áreas</div>
                     <h2>Líneas de investigación</h2>
                 </div>
             </div>

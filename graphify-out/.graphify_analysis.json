@@ -1,0 +1,380 @@
+{
+  "communities": {
+    "0": [
+      "prepersist",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_publication",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_publication_java_entity",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_publication_java_table",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_publication_publication",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_publication_publication_getcreatedat",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_publication_publication_getid",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_publication_publication_getlink",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_publication_publication_getresearcher",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_publication_publication_getsortorder",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_publication_publication_gettitle",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_publication_publication_prepersist",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_publication_publication_setcreatedat",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_publication_publication_setid",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_publication_publication_setlink",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_publication_publication_setresearcher",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_publication_publication_setsortorder",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_publication_publication_settitle",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_addpublication",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_getpublications",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_setpublications",
+      "src_main_java_mx_uabc_fcitec_laboratorio_repository_publicationrepository_publicationrepository_findbyidandresearcherid",
+      "src_main_java_mx_uabc_fcitec_laboratorio_repository_publicationrepository_publicationrepository_findbyresearcheridorderbysortorderasccreatedatdesc",
+      "src_main_java_mx_uabc_fcitec_laboratorio_repository_publicationrepository_publicationrepository_findtop8byorderbycreatedatdesc",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice_researcherservice_deletepublication",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice_researcherservice_findrecentpublications",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice_researcherservice_findresearcherorthrow",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice_researcherservice_movepublication",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice_researcherservice_normalizepublicationorder",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice_researcherservice_savepublication",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice_researcherservice_syncsitepapers",
+      "transactional"
+    ],
+    "1": [
+      "bcryptpasswordencoder",
+      "commandlinerunner",
+      "component",
+      "jparepository",
+      "service",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_admincontroller_admincontroller_admincontroller",
+      "src_main_java_mx_uabc_fcitec_laboratorio_repository_publicationrepository",
+      "src_main_java_mx_uabc_fcitec_laboratorio_repository_publicationrepository_publicationrepository",
+      "src_main_java_mx_uabc_fcitec_laboratorio_repository_researcherrepository",
+      "src_main_java_mx_uabc_fcitec_laboratorio_repository_researcherrepository_researcherrepository",
+      "src_main_java_mx_uabc_fcitec_laboratorio_repository_researcherrepository_researcherrepository_findallbyorderbyidasc",
+      "src_main_java_mx_uabc_fcitec_laboratorio_repository_sociallinkrepository",
+      "src_main_java_mx_uabc_fcitec_laboratorio_repository_sociallinkrepository_sociallinkrepository",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_dataseeder",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_dataseeder_dataseeder",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_dataseeder_dataseeder_dataseeder",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_dataseeder_dataseeder_run",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_dataseeder_java_override",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice_java_multipartfile",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice_researcherservice",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice_researcherservice_ensureinitialresearchers",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice_researcherservice_findallresearchers",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice_researcherservice_getextension",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice_researcherservice_researcherservice",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice_researcherservice_storeimageifpresent"
+    ],
+    "2": [
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_addsociallink",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_getsociallinks",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_setsociallinks",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_sociallink",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_sociallink_java_entity",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_sociallink_java_table",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_sociallink_sociallink",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_sociallink_sociallink_gethref",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_sociallink_sociallink_geticonslug",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_sociallink_sociallink_geticonurl",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_sociallink_sociallink_getid",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_sociallink_sociallink_getname",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_sociallink_sociallink_getresearcher",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_sociallink_sociallink_getshortlabel",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_sociallink_sociallink_getsortorder",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_sociallink_sociallink_geturl",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_sociallink_sociallink_isemail",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_sociallink_sociallink_isiconavailable",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_sociallink_sociallink_normalizename",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_sociallink_sociallink_setid",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_sociallink_sociallink_setname",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_sociallink_sociallink_setresearcher",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_sociallink_sociallink_setsortorder",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_sociallink_sociallink_seturl",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice_researcherservice_replacesociallinks",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice_researcherservice_safelist"
+    ],
+    "3": [
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_java_entity",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_java_table",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_getbio",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_getemail",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_getid",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_getinitials",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_getname",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_getresearchlinelist",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_getresearchlines",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_getroledescription",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_getstatjcr",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_getstatprojects",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_getstatpublications",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_getstatsitepapers",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_getstatthesis",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_hasanystats",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_hasbanner",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_hasphoto",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_isnotblank",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_ispasswordchangerequired",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_setid"
+    ],
+    "4": [
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_admincontroller",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_admincontroller_admincontroller",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_admincontroller_admincontroller_changepassword",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_admincontroller_admincontroller_dashboard",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_admincontroller_admincontroller_deleteprofilebanner",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_admincontroller_admincontroller_deleteprofilephoto",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_admincontroller_admincontroller_deletepublication",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_admincontroller_admincontroller_getactiveresearcherid",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_admincontroller_admincontroller_movepublication",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_admincontroller_admincontroller_requireactiveresearcherid",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_admincontroller_admincontroller_savepublication",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_admincontroller_admincontroller_updateprofile",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_admincontroller_admincontroller_updatesocials",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_admincontroller_admincontroller_updatestats",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_admincontroller_java_controller",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_admincontroller_java_getmapping",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_admincontroller_java_httpsession",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_admincontroller_java_model",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_admincontroller_java_multipartfile",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_admincontroller_java_postmapping",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_admincontroller_java_redirectattributes"
+    ],
+    "5": [
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_publiccontroller",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_publiccontroller_java_controller",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_publiccontroller_java_getmapping",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_publiccontroller_java_httpsession",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_publiccontroller_java_model",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_publiccontroller_java_postmapping",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_publiccontroller_java_redirectattributes",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_publiccontroller_publiccontroller",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_publiccontroller_publiccontroller_authenticate",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_publiccontroller_publiccontroller_home",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_publiccontroller_publiccontroller_login",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_publiccontroller_publiccontroller_logout",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_publiccontroller_publiccontroller_parsefirstnumber",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_publiccontroller_publiccontroller_profile",
+      "src_main_java_mx_uabc_fcitec_laboratorio_controller_publiccontroller_publiccontroller_publiccontroller"
+    ],
+    "6": [
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_getbannerurl",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_getphotourl",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_setbannerurl",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_setbio",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_setinitials",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_setname",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_setphotourl",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_setresearchlines",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_setroledescription",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice_researcherservice_buildinitials",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice_researcherservice_clean",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice_researcherservice_deleteprofilebanner",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice_researcherservice_deleteprofilephoto",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice_researcherservice_deletestoredimage",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice_researcherservice_updateprofile"
+    ],
+    "7": [
+      "configuration",
+      "resourcehandlerregistry",
+      "src_main_java_mx_uabc_fcitec_laboratorio_config_webconfig",
+      "src_main_java_mx_uabc_fcitec_laboratorio_config_webconfig_java_override",
+      "src_main_java_mx_uabc_fcitec_laboratorio_config_webconfig_webconfig",
+      "src_main_java_mx_uabc_fcitec_laboratorio_config_webconfig_webconfig_addresourcehandlers",
+      "src_main_java_mx_uabc_fcitec_laboratorio_config_webconfig_webconfig_webconfig",
+      "webmvcconfigurer"
+    ],
+    "8": [
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_setemail",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_setstatjcr",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_setstatprojects",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_setstatpublications",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_setstatsitepapers",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_setstatthesis",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice_researcherservice_createinstitutionalaccountifmissing",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice_researcherservice_updatestats"
+    ],
+    "9": [
+      "springbootapplication",
+      "src_main_java_mx_uabc_fcitec_laboratorio_laboratoriosiiapplication",
+      "src_main_java_mx_uabc_fcitec_laboratorio_laboratoriosiiapplication_laboratoriosiiapplication",
+      "src_main_java_mx_uabc_fcitec_laboratorio_laboratoriosiiapplication_laboratoriosiiapplication_main"
+    ],
+    "10": [
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_getpasswordhash",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_setpasswordchangerequired",
+      "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher_setpasswordhash",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice_researcherservice_changepassword"
+    ],
+    "11": [
+      "src_main_java_mx_uabc_fcitec_laboratorio_repository_researcherrepository_researcherrepository_findbyemailignorecase",
+      "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice_researcherservice_authenticate"
+    ],
+    "12": [
+      "pkg_mx_uabc_fcitec_laboratorio_sii"
+    ],
+    "13": [
+      "src_main_resources_static_js_app"
+    ]
+  },
+  "cohesion": {
+    "0": 0.11088709677419355,
+    "1": 0.12923076923076923,
+    "2": 0.11692307692307692,
+    "3": 0.09881422924901186,
+    "4": 0.30952380952380953,
+    "5": 0.24761904761904763,
+    "6": 0.18095238095238095,
+    "7": 0.35714285714285715,
+    "8": 0.39285714285714285,
+    "9": 0.6666666666666666,
+    "10": 0.5,
+    "11": 1.0,
+    "12": 1.0,
+    "13": 1.0
+  },
+  "gods": [
+    {
+      "id": "src_main_java_mx_uabc_fcitec_laboratorio_entity_researcher_researcher",
+      "label": "Researcher",
+      "degree": 64
+    },
+    {
+      "id": "src_main_java_mx_uabc_fcitec_laboratorio_service_researcherservice_researcherservice",
+      "label": "ResearcherService",
+      "degree": 37
+    },
+    {
+      "id": "src_main_java_mx_uabc_fcitec_laboratorio_entity_publication_publication",
+      "label": "Publication",
+      "degree": 29
+    },
+    {
+      "id": "src_main_java_mx_uabc_fcitec_laboratorio_entity_sociallink_sociallink",
+      "label": "SocialLink",
+      "degree": 28
+    },
+    {
+      "id": "src_main_java_mx_uabc_fcitec_laboratorio_controller_admincontroller_admincontroller",
+      "label": "AdminController",
+      "degree": 16
+    },
+    {
+      "id": "src_main_java_mx_uabc_fcitec_laboratorio_controller_publiccontroller_publiccontroller",
+      "label": "PublicController",
+      "degree": 10
+    },
+    {
+      "id": "src_main_java_mx_uabc_fcitec_laboratorio_repository_publicationrepository_publicationrepository",
+      "label": "PublicationRepository",
+      "degree": 9
+    },
+    {
+      "id": "src_main_java_mx_uabc_fcitec_laboratorio_repository_researcherrepository_researcherrepository",
+      "label": "ResearcherRepository",
+      "degree": 8
+    },
+    {
+      "id": "src_main_java_mx_uabc_fcitec_laboratorio_service_dataseeder_dataseeder",
+      "label": "DataSeeder",
+      "degree": 6
+    },
+    {
+      "id": "src_main_java_mx_uabc_fcitec_laboratorio_config_webconfig_webconfig",
+      "label": "WebConfig",
+      "degree": 5
+    }
+  ],
+  "surprises": [
+    {
+      "source": "AdminController",
+      "target": "ResearcherService",
+      "source_files": [
+        "src/main/java/mx/uabc/fcitec/laboratorio/controller/AdminController.java",
+        "src/main/java/mx/uabc/fcitec/laboratorio/service/ResearcherService.java"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "bridges separate communities"
+    },
+    {
+      "source": "PublicController",
+      "target": "ResearcherService",
+      "source_files": [
+        "src/main/java/mx/uabc/fcitec/laboratorio/controller/PublicController.java",
+        "src/main/java/mx/uabc/fcitec/laboratorio/service/ResearcherService.java"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "bridges separate communities"
+    },
+    {
+      "source": "Publication",
+      "target": "Researcher",
+      "source_files": [
+        "src/main/java/mx/uabc/fcitec/laboratorio/entity/Publication.java",
+        "src/main/java/mx/uabc/fcitec/laboratorio/entity/Researcher.java"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "bridges separate communities"
+    },
+    {
+      "source": "PublicationRepository",
+      "target": "Publication",
+      "source_files": [
+        "src/main/java/mx/uabc/fcitec/laboratorio/repository/PublicationRepository.java",
+        "src/main/java/mx/uabc/fcitec/laboratorio/entity/Publication.java"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "bridges separate communities"
+    },
+    {
+      "source": "Researcher",
+      "target": "SocialLink",
+      "source_files": [
+        "src/main/java/mx/uabc/fcitec/laboratorio/entity/Researcher.java",
+        "src/main/java/mx/uabc/fcitec/laboratorio/entity/SocialLink.java"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "bridges separate communities"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `Researcher` connect `Community 3` to `Community 0`, `Community 1`, `Community 2`, `Community 4`, `Community 5`, `Community 6`, `Community 8`, `Community 10`, `Community 11`?",
+      "why": "High betweenness centrality (0.414) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `ResearcherService` connect `Community 1` to `Community 0`, `Community 2`, `Community 4`, `Community 5`, `Community 6`, `Community 8`, `Community 10`, `Community 11`?",
+      "why": "High betweenness centrality (0.214) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `SocialLink` connect `Community 2` to `Community 1`, `Community 3`?",
+      "why": "High betweenness centrality (0.166) - this node is a cross-community bridge."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `mx.uabc.fcitec:laboratorio-sii` to the rest of the system?",
+      "why": "1 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 0` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.11088709677419355 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 1` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.12923076923076923 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 2` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.11692307692307692 - nodes in this community are weakly interconnected."
+    }
+  ]
+}

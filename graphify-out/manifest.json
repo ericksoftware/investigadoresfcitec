@@ -1,0 +1,202 @@
+{
+  ".codex/hooks.json": {
+    "mtime": 1785465147.1864185,
+    "ast_hash": "9fde8c222eb7f62d9384a7aa0242a0c7",
+    "semantic_hash": "9fde8c222eb7f62d9384a7aa0242a0c7"
+  },
+  "pom.xml": {
+    "mtime": 1779146927.0915058,
+    "ast_hash": "d12dd6967d5b488f3c96537316a60fca",
+    "semantic_hash": "d12dd6967d5b488f3c96537316a60fca"
+  },
+  "skills-lock.json": {
+    "mtime": 1785464691.9681153,
+    "ast_hash": "534ba9f2480651a8c854f263bb1395b4",
+    "semantic_hash": "534ba9f2480651a8c854f263bb1395b4"
+  },
+  "src/main/java/mx/uabc/fcitec/laboratorio/LaboratorioSiiApplication.java": {
+    "mtime": 1779146927.127389,
+    "ast_hash": "58ca4962707cf26a2357bf165ab98833",
+    "semantic_hash": "58ca4962707cf26a2357bf165ab98833"
+  },
+  "src/main/java/mx/uabc/fcitec/laboratorio/config/WebConfig.java": {
+    "mtime": 1779146927.2304423,
+    "ast_hash": "cabd7868bdb18aa55f2abe0bb4e03ccf",
+    "semantic_hash": "cabd7868bdb18aa55f2abe0bb4e03ccf"
+  },
+  "src/main/java/mx/uabc/fcitec/laboratorio/controller/AdminController.java": {
+    "mtime": 1779146927.147391,
+    "ast_hash": "ad624c3c5e80408b3aec84bda7898899",
+    "semantic_hash": "ad624c3c5e80408b3aec84bda7898899"
+  },
+  "src/main/java/mx/uabc/fcitec/laboratorio/controller/PublicController.java": {
+    "mtime": 1779146927.1413925,
+    "ast_hash": "315c2a3cb711957858c40afaafedd50e",
+    "semantic_hash": "315c2a3cb711957858c40afaafedd50e"
+  },
+  "src/main/java/mx/uabc/fcitec/laboratorio/entity/Publication.java": {
+    "mtime": 1779146927.1683888,
+    "ast_hash": "d02fbe90e14da2ff1bb1fc534e1fd0ee",
+    "semantic_hash": "d02fbe90e14da2ff1bb1fc534e1fd0ee"
+  },
+  "src/main/java/mx/uabc/fcitec/laboratorio/entity/Researcher.java": {
+    "mtime": 1779146927.1633904,
+    "ast_hash": "d1a76e2de73a272eb229a2f366731348",
+    "semantic_hash": "d1a76e2de73a272eb229a2f366731348"
+  },
+  "src/main/java/mx/uabc/fcitec/laboratorio/entity/SocialLink.java": {
+    "mtime": 1779146927.1733904,
+    "ast_hash": "dd593be03b23a409b50d00ed31e371c6",
+    "semantic_hash": "dd593be03b23a409b50d00ed31e371c6"
+  },
+  "src/main/java/mx/uabc/fcitec/laboratorio/repository/PublicationRepository.java": {
+    "mtime": 1779146927.1991386,
+    "ast_hash": "f9bb0c15bbe56cff04134a67d9836bec",
+    "semantic_hash": "f9bb0c15bbe56cff04134a67d9836bec"
+  },
+  "src/main/java/mx/uabc/fcitec/laboratorio/repository/ResearcherRepository.java": {
+    "mtime": 1779146927.1941552,
+    "ast_hash": "ebb93c5a1a04b4d54291a6dd75322c66",
+    "semantic_hash": "ebb93c5a1a04b4d54291a6dd75322c66"
+  },
+  "src/main/java/mx/uabc/fcitec/laboratorio/repository/SocialLinkRepository.java": {
+    "mtime": 1779146927.203679,
+    "ast_hash": "8ce5092d565bb15441da28f36bbd891c",
+    "semantic_hash": "8ce5092d565bb15441da28f36bbd891c"
+  },
+  "src/main/java/mx/uabc/fcitec/laboratorio/service/DataSeeder.java": {
+    "mtime": 1779146927.218476,
+    "ast_hash": "0c34c0b6b45c9d24ef276f9cc5a9b04b",
+    "semantic_hash": "0c34c0b6b45c9d24ef276f9cc5a9b04b"
+  },
+  "src/main/java/mx/uabc/fcitec/laboratorio/service/ResearcherService.java": {
+    "mtime": 1779146927.2134764,
+    "ast_hash": "5a11a50fbc85f54285f79a61891f4232",
+    "semantic_hash": "5a11a50fbc85f54285f79a61891f4232"
+  },
+  "src/main/resources/static/js/app.js": {
+    "mtime": 1779146927.2970893,
+    "ast_hash": "89fd6c5d6dbdc63eb68355966ab01f15",
+    "semantic_hash": "89fd6c5d6dbdc63eb68355966ab01f15"
+  },
+  ".agents/skills/accessibility/SKILL.md": {
+    "mtime": 1784356739.7638462,
+    "ast_hash": "8b501fd5421c176e106af8891dc3d502",
+    "semantic_hash": ""
+  },
+  ".agents/skills/accessibility/references/A11Y-PATTERNS.md": {
+    "mtime": 1784356739.765846,
+    "ast_hash": "2995457ea35b394cc9665fa502d66e85",
+    "semantic_hash": ""
+  },
+  ".agents/skills/accessibility/references/WCAG.md": {
+    "mtime": 1784356739.7673564,
+    "ast_hash": "1aeaf4a30d2ceb69edec5a62bfb084ee",
+    "semantic_hash": ""
+  },
+  ".agents/skills/frontend-design/LICENSE.txt": {
+    "mtime": 1784356737.8654249,
+    "ast_hash": "2ee41112a44fe7014dce33e26468ba93",
+    "semantic_hash": ""
+  },
+  ".agents/skills/frontend-design/SKILL.md": {
+    "mtime": 1784356737.8676279,
+    "ast_hash": "06a0520e81f698334258c73ff0de533b",
+    "semantic_hash": ""
+  },
+  ".agents/skills/java-coding-standards/SKILL.md": {
+    "mtime": 1785464691.9621215,
+    "ast_hash": "3465aae20cc3de0ca6e0fbb8a8160f9e",
+    "semantic_hash": ""
+  },
+  ".agents/skills/java-docs/SKILL.md": {
+    "mtime": 1785464691.9571164,
+    "ast_hash": "154edf6d11651f13fa0071acdecbb33f",
+    "semantic_hash": ""
+  },
+  ".agents/skills/java-springboot/SKILL.md": {
+    "mtime": 1785464691.966116,
+    "ast_hash": "f9d3a251148ea846cc61176d8294bfd3",
+    "semantic_hash": ""
+  },
+  ".agents/skills/seo/SKILL.md": {
+    "mtime": 1784356737.7247572,
+    "ast_hash": "51a3d2c0e33d8303d0377802e565f54c",
+    "semantic_hash": ""
+  },
+  ".codex/skills/graphify/SKILL.md": {
+    "mtime": 1785465147.1804154,
+    "ast_hash": "9127de0dec724028abc460ddb4db1bb3",
+    "semantic_hash": ""
+  },
+  ".codex/skills/graphify/references/add-watch.md": {
+    "mtime": 1785464821.8548417,
+    "ast_hash": "d59d027fe449f06aa03905a01184e779",
+    "semantic_hash": ""
+  },
+  ".codex/skills/graphify/references/exports.md": {
+    "mtime": 1785464821.9208412,
+    "ast_hash": "9da2a2152e60a22f07f05fed5158f287",
+    "semantic_hash": ""
+  },
+  ".codex/skills/graphify/references/extraction-spec.md": {
+    "mtime": 1785464821.924842,
+    "ast_hash": "bf895ec4d4e40f5f66f7d31c2a9bd4a7",
+    "semantic_hash": ""
+  },
+  ".codex/skills/graphify/references/github-and-merge.md": {
+    "mtime": 1785464821.9498422,
+    "ast_hash": "cde13df085e4c492aeb7ba298a996d0d",
+    "semantic_hash": ""
+  },
+  ".codex/skills/graphify/references/hooks.md": {
+    "mtime": 1785464821.9538422,
+    "ast_hash": "3f545db6ce646650bb9de588f5512a27",
+    "semantic_hash": ""
+  },
+  ".codex/skills/graphify/references/query.md": {
+    "mtime": 1785464821.9568415,
+    "ast_hash": "3c46f8ad006874260614ed8657d02307",
+    "semantic_hash": ""
+  },
+  ".codex/skills/graphify/references/transcribe.md": {
+    "mtime": 1785464821.9598422,
+    "ast_hash": "67b6a5fa6c0974e18f60db9f8932fbd8",
+    "semantic_hash": ""
+  },
+  ".codex/skills/graphify/references/update.md": {
+    "mtime": 1785464821.997842,
+    "ast_hash": "9378bd03d56baaf78bd738ab3848f142",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1785465147.1824176,
+    "ast_hash": "21ceb6533048be51308e69e7b74a35cf",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1779147877.7809083,
+    "ast_hash": "b777f1448e8051cbc90a090016209a2c",
+    "semantic_hash": ""
+  },
+  "src/main/resources/templates/admin.html": {
+    "mtime": 1785467137.1624188,
+    "ast_hash": "34446f50265c7fa101524b7e7e59d354",
+    "semantic_hash": ""
+  },
+  "src/main/resources/templates/home.html": {
+    "mtime": 1785467132.0874736,
+    "ast_hash": "8e3c4dc54e4bf633a91d4aad4c450329",
+    "semantic_hash": ""
+  },
+  "src/main/resources/templates/login.html": {
+    "mtime": 1785465853.2136023,
+    "ast_hash": "aae40437e022a0921e83063229a4214c",
+    "semantic_hash": ""
+  },
+  "src/main/resources/templates/profile.html": {
+    "mtime": 1785467133.891539,
+    "ast_hash": "9331e3ad83fef9003aaf16cc4e9e63b8",
+    "semantic_hash": ""
+  }
+}
